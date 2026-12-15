@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ujjain Darshan - उज्जैन के मंदिरों की पूजा और अधिकृत चढ़ावा बुकिंग का डिजिटल प्लेटफॉर्म।">
+<meta name="theme-color" content="#172337">
+<title>Ujjain Darshan | उज्जैन के मंदिर, पूजा और चढ़ावा</title>
+<style>
+:root{--navy:#172337;--navy2:#223653;--gold:#d9b66f;--cream:#fff9ed;--ink:#202838;--muted:#687386;--line:#e9e3d8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif;color:var(--ink);background:#faf9f6}
+a{color:inherit;text-decoration:none}button,input,select{font:inherit}.wrap{width:min(1120px,92%);margin:auto}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:10;box-shadow:0 4px 18px #101a2b25}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.5px}.mark{width:42px;height:42px;border-radius:13px;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-size:24px}.brand small{display:block;font-size:10px;letter-spacing:1.5px;color:#d9dce3;font-weight:500}.links{display:flex;gap:24px;font-size:14px;color:#f1eee7}.links a:hover{color:var(--gold)}.menu{display:none;background:none;border:1px solid #ffffff55;color:white;border-radius:9px;padding:8px 11px}
+.hero{background:linear-gradient(115deg,#111d30ed,#172337d9),url('https://images.unsplash.com/photo-1606293926075-69a00db?auto=format&fit=crop&w=1800&q=85');background-size:cover;background-position:center;color:white;padding:78px 0 68px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center}.eyebrow{color:var(--gold);font-weight:700;letter-spacing:2px;font-size:12px}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.13;margin:14px 0}.hero p{color:#e2e6ec;line-height:1.8;max-width:560px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{border:0;border-radius:11px;padding:13px 20px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px}.primary{background:var(--gold);color:#182337}.outline{border:1px solid #ffffff80;color:white;background:#ffffff0b}.hero-art{border:1px solid #ffffff35;background:#ffffff12;padding:13px;border-radius:24px;backdrop-filter:blur(4px)}.hero-art img{width:100%;height:290px;object-fit:cover;border-radius:16px}.art-caption{display:flex;justify-content:space-between;align-items:center;padding:12px 5px 2px;color:#f6e7c5;font-size:13px}
+.quick{margin-top:-25px;position:relative;z-index:2}.quick-grid{display:grid;grid-template-columns:repeat(3,1fr);background:white;border-radius:17px;box-shadow:0 12px 35px #17233716;padding:19px}.quick-item{text-align:center;padding:8px;border-right:1px solid var(--line)}.quick-item:last-child{border:0}.quick-item b{display:block;margin-top:5px}.quick-item span{font-size:12px;color:var(--muted)}
+section{padding:62px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:25px}.section-head h2{margin:6px 0;font-size:30px;color:var(--navy)}.section-head p{margin:0;color:var(--muted);font-size:14px}.kicker{color:#9b7837;font-size:12px;font-weight:800;letter-spacing:1.5px}
+.temples{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.card{background:white;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 5px 18px #17233708;transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:0 12px 28px #17233714}.card img{width:100%;height:165px;object-fit:cover;background:#e8e2d7}.card-body{padding:15px}.tag{display:inline-block;background:#f8f0df;color:#8b692b;padding:5px 9px;border-radius:20px;font-size:11px;font-weight:700}.card h3{margin:10px 0 5px;color:var(--navy);font-size:18px}.card p{font-size:13px;color:var(--muted);line-height:1.6;min-height:40px}.text-btn{border:0;background:none;padding:0;color:#8b692b;font-weight:800;cursor:pointer}
+.services{background:#f1eee7}.service-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.service{background:white;border:1px solid var(--line);border-radius:17px;padding:24px;display:flex;gap:17px;align-items:flex-start}.service-icon{width:52px;height:52px;border-radius:15px;background:#f8f0df;display:grid;place-items:center;font-size:25px;flex-shrink:0}.service h3{margin:2px 0 7px;color:var(--navy)}.service p{margin:0;color:var(--muted);font-size:14px;line-height:1.65}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:22px;border-radius:16px;background:white;border:1px solid var(--line)}.num{width:34px;height:34px;border-radius:50%;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-weight:800}.step h3{font-size:17px;color:var(--navy);margin:13px 0 6px}.step p{font-size:13px;color:var(--muted);line-height:1.6;margin:0}
+.cta{background:var(--navy);color:white;border-radius:22px;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:20px}.cta h2{margin:0 0 7px;color:#f4d99f}.cta p{margin:0;color:#d8deea;font-size:14px}
+footer{background:#101a2a;color:#d5dce7;padding:34px 0 20px}.foot{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}.foot p{font-size:13px;color:#aeb8c8;max-width:460px;line-height:1.7}.copyright{border-top:1px solid #ffffff20;margin-top:24px;padding-top:16px;font-size:12px;color:#aeb8c8}
+.modal{display:none;position:fixed;inset:0;background:#0b1424aa;z-index:30;padding:20px;align-items:center;justify-content:center}.modal.show{display:flex}.modal-box{background:white;width:min(480px,100%);border-radius:18px;padding:24px;position:relative;max-height:90vh;overflow:auto}.close{position:absolute;right:16px;top:13px;border:0;background:#f1eee7;border-radius:50%;width:32px;height:32px;cursor:pointer}.modal-box h2{color:var(--navy);margin:0 35px 7px 0}.modal-box p{font-size:13px;color:var(--muted);line-height:1.6}.field{margin:13px 0}.field label{display:block;font-size:13px;font-weight:700;margin-bottom:6px}.field input,.field select{width:100%;border:1px solid #dcd6ca;border-radius:9px;padding:11px;background:white}.notice{font-size:11px!important;background:#fff7e8;padding:10px;border-radius:9px}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr}.hero-art{max-width:540px}.temples{grid-template-columns:repeat(2,1fr)}.links{display:none}.menu{display:block}.links.open{display:flex;position:absolute;top:72px;left:0;right:0;background:var(--navy);padding:20px;flex-direction:column;gap:17px}.steps{grid-template-columns:1fr}.cta{align-items:flex-start;flex-direction:column}}
+@media(max-width:540px){.hero{padding:55px 0 55px}.hero-art img{height:210px}.quick-grid{padding:10px}.quick-item{font-size:12px}.quick-item span{font-size:10px}.temples{gap:11px}.card img{height:125px}.card-body{padding:11px}.card h3{font-size:15px}.card p{font-size:12px;min-height:55px}.section-head{display:block}.section-head h2{font-size:25px}.service-grid{grid-template-columns:1fr}.service{padding:18px}.cta{padding:25px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#"><span class="mark">ॐ</span><span>UJJAIN DARSHAN<small>PUJA • CHADHAVA • UJJAIN</small></span></a>
+  <nav class="links" id="navLinks"><a href="#temples">मंदिर</a><a href="#services">पूजा सेवाएं</a><a href="#how">कैसे बुक करें</a><a href="#contact">संपर्क</a></nav>
+  <button class="menu" onclick="document.getElementById('navLinks').classList.toggle('open')">मेन्यू ☰</button>
+ </div>
+</header>
+<main>
+ <section class="hero">
+  <div class="wrap hero-grid">
+   <div><div class="eyebrow">उज्जैन के मंदिर • एक डिजिटल मंच</div><h1>जय श्री महाकाल</h1><h2 style="font-size:clamp(22px,3vw,32px);margin:0;color:#f5dfb5">उज्जैन की पूजा और चढ़ावा, अब ऑनलाइन</h2>
+   <p>अपने पसंदीदा मंदिर की पूजा सेवा चुनें और अधिकृत चढ़ावा बुकिंग की जानकारी प्राप्त करें। आस्था को तकनीक से जोड़ने की एक पहल।</p>
+   <div class="hero-actions"><a class="btn primary" href="#temples">मंदिर देखें →</a><a class="btn outline" href="#services">सेवाएं जानें</a></div></div>
+   <div class="hero-art"><img src="https://images.unsplash.com/photo-1606293926075-69a00db?auto=format&fit=crop&w=1000&q=85" alt="उज्जैन मंदिर का दृश्य" onerror="this.src='https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1000&q=85'"><div class="art-caption"><b>उज्जैन दर्शन</b><span>हर हर महादेव 🙏</span></div></div>
+  </div>
+ </section>
+ <div class="wrap quick"><div class="quick-grid"><div class="quick-item">🛕<b>मंदिर आधारित</b><span>एक जगह पर सेवाएं</span></div><div class="quick-item">🙏<b>पूजा बुकिंग</b><span>नाम-गोत्र विवरण के साथ</span></div><div class="quick-item">🌼<b>चढ़ावा सेवा</b><span>अधिकृत विकल्पों के साथ</span></div></div></div>
+ <section id="temples"><div class="wrap"><div class="section-head"><div><div class="kicker">OUR TEMPLE PARTNERS</div><h2>हमारे मंदिर</h2><p>उज्जैन के चुने हुए मंदिरों की पूजा और चढ़ावा सेवाएं।</p></div></div>
+  <div class="temples">
+   <article class="card"><img src="https://images.unsplash.com/photo-1606293926075-69a00db?auto=format&fit=crop&w=700&q=80" alt="शनि मंदिर"><div class="card-body"><span class="tag">मंदिर सेवा</span><h3>शनि मंदिर</h3><p>शनि पूजा और मंदिर प्रबंधन द्वारा उपलब्ध कराई गई चढ़ावा सेवाएं।</p><button class="text-btn" onclick="openBooking('शनि मंदिर')">विवरण / बुकिंग →</button></div></article>
+   <article class="card"><img src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=700&q=80" alt="कालभैरव मंदिर"><div class="card-body"><span class="tag">मंदिर सेवा</span><h3>श्री कालभैरव मंदिर</h3><p>मंदिर की उपलब्ध और स्वीकृत पूजा सेवाओं की जानकारी।</p><button class="text-btn" onclick="openBooking('श्री कालभैरव मंदिर')">विवरण / बुकिंग →</button></div></article>
+   <article class="card"><img src="https://images.unsplash.com/photo-1604608672516-8b3b2f3b5f2a?auto=format&fit=crop&w=700&q=80" alt="माँ बगलामुखी मंदिर"><div class="card-body"><span class="tag">मंदिर सेवा</span><h3>माँ बगलामुखी मंदिर</h3><p>पूजा और हवन संबंधी सेवाएं, मंदिर की पुष्टि के अनुसार।</p><button class="text-btn" onclick="openBooking('माँ बगलामुखी मंदिर')">विवरण / बुकिंग →</button></div></article>
+   <article class="card"><img src="https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=700&q=80" alt="खाटू श्याम मंदिर"><div class="card-body"><span class="tag">मंदिर सेवा</span><h3>खाटू श्याम मंदिर</h3><p>पूजा और अधिकृत चढ़ावा विकल्पों की जानकारी।</p><button class="text-btn" onclick="openBooking('खाटू श्याम मंदिर')">विवरण / बुकिंग →</button></div></article>
+  </div>
+ </div></section>
+ <section class="services" id="services"><div class="wrap"><div class="section-head"><div><div class="kicker">OUR SERVICES</div><h2>पूजा और चढ़ावा सेवाएं</h2><p>भक्तों के लिए सरल डिजिटल सुविधा।</p></div></div><div class="service-grid">
+  <div class="service"><div class="service-icon">🪔</div><div><h3>पूजा बुकिंग</h3><p>मंदिर और उपलब्ध पूजा सेवा चुनें। नाम, गोत्र और पसंदीदा तारीख का विवरण साझा करें।</p></div></div>
+  <div class="service"><div class="service-icon">🌺</div><div><h3>ऑनलाइन चढ़ावा</h3><p>संबंधित मंदिर की अनुमति और उपलब्धता के अनुसार चढ़ावा विकल्प चुनें।</p></div></div>
+ </div></div></section>
+ <section id="how"><div class="wrap"><div class="section-head"><div><div class="kicker">SIMPLE BOOKING</div><h2>बुकिंग कैसे करें?</h2><p>तीन आसान चरणों में अपनी बुकिंग का अनुरोध भेजें।</p></div></div><div class="steps">
+  <div class="step"><div class="num">1</div><h3>मंदिर चुनें</h3><p>अपनी पसंद का मंदिर और उपलब्ध सेवा चुनें।</p></div>
+  <div class="step"><div class="num">2</div><h3>विवरण भरें</h3><p>भक्त का नाम, गोत्र और संपर्क जानकारी दें।</p></div>
+  <div class="step"><div class="num">3</div><h3>पुष्टि प्राप्त करें</h3><p>टीम उपलब्धता और भुगतान की जानकारी साझा करके बुकिंग की पुष्टि करेगी।</p></div>
+ </div></div></section>
+ <section id="contact"><div class="wrap"><div class="cta"><div><h2>उज्जैन दर्शन से जुड़ें</h2><p>पूजा या चढ़ावा सेवा के बारे में जानकारी के लिए संपर्क करें।</p></div><a class="btn primary" href="mailto:contact@ujjaindarshan.example">संपर्क करें</a></div></div></section>
+</main>
+<footer><div class="wrap"><div class="foot"><div><div class="brand"><span class="mark">ॐ</span><span>UJJAIN DARSHAN<small>PUJA • CHADHAVA • UJJAIN</small></span></div><p>उज्जैन के मंदिरों की पूजा और अधिकृत चढ़ावा सेवाओं को डिजिटल माध्यम से भक्तों तक पहुंचाने की पहल।</p></div><div><b>महत्वपूर्ण</b><p>सेवाओं की उपलब्धता मंदिर प्रबंधन की अनुमति और पुष्टि पर निर्भर करेगी। यह प्रारंभिक वेबसाइट प्रोटोटाइप है।</p></div></div><div class="copyright">© 2026 Ujjain Darshan. सर्वाधिकार सुरक्षित।</div></div></footer>
+<div class="modal" id="bookingModal" onclick="if(event.target===this)closeBooking()"><div class="modal-box"><button class="close" onclick="closeBooking()">✕</button><h2 id="modalTitle">पूजा बुकिंग अनुरोध</h2><p>अपना विवरण भरें। यह डेमो फॉर्म है; अभी कोई भुगतान या वास्तविक बुकिंग नहीं होगी।</p>
+ <form onsubmit="submitDemo(event)"><div class="field"><label>सेवा चुनें</label><select id="serviceType"><option>पूजा बुकिंग</option><option>चढ़ावा संबंधी जानकारी</option></select></div><div class="field"><label>भक्त का नाम</label><input required placeholder="पूरा नाम"></div><div class="field"><label>गोत्र (यदि लागू हो)</label><input placeholder="गोत्र"></div><div class="field"><label>मोबाइल नंबर</label><input required type="tel" pattern="[0-9+() -]{8,18}" placeholder="संपर्क नंबर"></div><div class="field"><label>पसंदीदा तारीख</label><input type="date"></div><p class="notice">अभी यह केवल डिजाइन डेमो है। वास्तविक बुकिंग, भुगतान, रसीद और मंदिर पुष्टि बाद में जोड़ी जाएगी।</p><button class="btn primary" style="width:100%" type="submit">डेमो अनुरोध देखें</button></form></div></div>
+<script>
+let selectedTemple='';
+function openBooking(name){selectedTemple=name;document.getElementById('modalTitle').textContent=name+' – सेवा अनुरोध';document.getElementById('bookingModal').classList.add('show')}
+function closeBooking(){document.getElementById('bookingModal').classList.remove('show')}
+function submitDemo(e){e.preventDefault();alert('यह डेमो फॉर्म है। '+selectedTemple+' के लिए अभी कोई वास्तविक बुकिंग या भुगतान नहीं हुआ है।');closeBooking()}
+</script>
+</body></html>
